@@ -28,8 +28,7 @@ JavaFX, OpenCV, LIBSVM, Gradle, JUnit, TestFX
 
 [17]	Visual Geometry Group, “Synthetic Word Dataset ”, Department of Engineering Science, University of Oxford
 
-
-<a href="https://github.com/Arxa/VideoText_Extractor/files/2042676/Thesis_Nikiforos_Archakis_10.pdf"> <h3>Download my Thesis [PDF-Greek]</h3></a>
+[Download my Thesis [PDF-Greek]](https://github.com/Arxa/VideoText_Extractor/files/2042676/Thesis_Nikiforos_Archakis_10.pdf)
 
 <br>
 <br>
